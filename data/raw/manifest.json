@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-29T07:51:30Z",
+  "fetched_at_utc": "2026-11-30T08:52:29Z",
   "sources": {
     "intents_volume": {
       "file": "data/raw/intents_volume.json",
@@ -11,8 +11,8 @@
       "http_status": [
         200
       ],
-      "sha256": "9be49f7f7aa2c5ae4fec8162b17f2aff468b45de3d98d9b1514ebe5b56a23f13",
-      "bytes": 51808
+      "sha256": "8f3924e9f8157ebb727a59ccee1025133be4fa9e6162faafe1baa177a25c5bbe",
+      "bytes": 51869
     },
     "intents_fees": {
       "file": "data/raw/intents_fees.json",
@@ -24,8 +24,8 @@
       "http_status": [
         200
       ],
-      "sha256": "17647790b521c2d8ae1d12cbe6f145d248a33053e7f25d283dbe5d608fdd240b",
-      "bytes": 40196
+      "sha256": "fa898f4b06467e376a6e1043e4715262d2c84adbe8238796bf06bc0af8014cc4",
+      "bytes": 40257
     },
     "intents_revenue": {
       "file": "data/raw/intents_revenue.json",
@@ -37,8 +37,8 @@
       "http_status": [
         200
       ],
-      "sha256": "646e4f88aca680792313d2c5c83a9fc9d6964826b685ef99ea9e3159ade7372a",
-      "bytes": 37742
+      "sha256": "5d41c5ede43175c9890734d9a55a8c4dac20306157a9944b89461716c41ca5e6",
+      "bytes": 37808
     },
     "intents_holders_revenue": {
       "file": "data/raw/intents_holders_revenue.json",
@@ -50,8 +50,8 @@
       "http_status": [
         200
       ],
-      "sha256": "0df5891bd220446f5fee42615485be49382a3bd5940a96afa6fda9efc8943f15",
-      "bytes": 37551
+      "sha256": "dee09d5fe91e4df53cf43cc2bdc2ba438014ab3bfa4fdf7d8a5fb61d58ccfef5",
+      "bytes": 37604
     },
     "near_price": {
       "file": "data/raw/near_price.json",
@@ -65,8 +65,8 @@
         200,
         200
       ],
-      "sha256": "5ff4de7c9b4f57e8c619d9b4ea36c444836134b965e310cf692ebb3e0793ef58",
-      "bytes": 33993
+      "sha256": "9ed1b118bc957d92c95d618a73ee9f2570a016ca58b460ad9aad10c339cf6093",
+      "bytes": 34045
     },
     "btc_price": {
       "file": "data/raw/btc_price.json",
@@ -80,8 +80,8 @@
         200,
         200
       ],
-      "sha256": "36cabdfdb04dc22aaca7618be75f522a899e79da7eb371b81f88f52532ca61e1",
-      "bytes": 33957
+      "sha256": "d962b52b58a6c248776af76625c5e316629caebb165e4aabf8fb4eb666a3f10e",
+      "bytes": 34008
     },
     "eth_price": {
       "file": "data/raw/eth_price.json",
@@ -95,8 +95,8 @@
         200,
         200
       ],
-      "sha256": "10130eacc3e76dae61373ca97dbc914553305f3ed74cb05c0912cf458c411706",
-      "bytes": 34528
+      "sha256": "cda28435d4e82862707ec66507fed562a5a69fa49b2ad5857fb4d20d4b6c1f54",
+      "bytes": 34580
     },
     "comparables_mcap": {
       "file": "data/raw/comparables_mcap.json",
@@ -116,8 +116,8 @@
       "http_status": [
         200
       ],
-      "sha256": "293ed8428593ce76bf31788008fb3e6912387ba1f8a343900758ffd1c3923a1a",
-      "bytes": 232
+      "sha256": "586dd006924cf4676b4b966ff84aa8ef5b06b310342c304e9d53b2cdded8ad3e",
+      "bytes": 233
     },
     "comp_hyperliquid_holders_revenue": {
       "file": "data/raw/comp_hyperliquid_holders_revenue.json",
@@ -129,8 +129,8 @@
       "http_status": [
         200
       ],
-      "sha256": "a1879d318ebeb23f2e9d690cd615a5efab7ebba94719c224ffd7c9129be254a1",
-      "bytes": 25440
+      "sha256": "2c1387e88b0d2b08c63a24b9fa0c22de408b356da887e92759bb21db76bb92e7",
+      "bytes": 25451
     },
     "comp_pumpfun_holders_revenue": {
       "file": "data/raw/comp_pumpfun_holders_revenue.json",
@@ -142,8 +142,8 @@
       "http_status": [
         200
       ],
-      "sha256": "4cc2c22ffef38a9042bb3f6a6d1cd85ed5d507e412d1871c098882714221ab0f",
-      "bytes": 17684
+      "sha256": "8a79c126ad79a534bdb35b2e1be6d94887d34d402ef768b8516c4b313d292731",
+      "bytes": 17704
     },
     "comp_jupiter_holders_revenue": {
       "file": "data/raw/comp_jupiter_holders_revenue.json",
@@ -155,8 +155,8 @@
       "http_status": [
         200
       ],
-      "sha256": "d26b23be53b15789b138c315cb5f0d97367cbffedba73aad448ef63794404bf9",
-      "bytes": 57032
+      "sha256": "862510d91eb138288340a55ba085ce3f10de23c3e219198477bb341fed0efc32",
+      "bytes": 57044
     },
     "nearblocks_stats": {
       "file": "data/raw/nearblocks_stats.json",
@@ -168,8 +168,8 @@
       "http_status": [
         200
       ],
-      "sha256": "6ffe4fa7a9674ffe41cb61bb19ccb58d7e6bb03dbfcd669a9ddc17fbfd8ef446",
-      "bytes": 437
+      "sha256": "c1ee47e2d2f6c3893ce1e0747b43727d9689539834714c1aec72674894faa8a3",
+      "bytes": 436
     },
     "near_chain_tvl": {
       "file": "data/raw/near_chain_tvl.json",
@@ -181,8 +181,8 @@
       "http_status": [
         200
       ],
-      "sha256": "5473e5898419ac6f4a3ce9bd1b2059572abf65ee92ee0b658a83951f2df664fb",
-      "bytes": 68650
+      "sha256": "71047e208e121c87fc46e4341c5f9bce4f519f48d85c7f7fba2b03e2b218dcd0",
+      "bytes": 68686
     }
   }
 }

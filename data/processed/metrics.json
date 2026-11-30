@@ -1,145 +1,145 @@
 {
- "as_of_last_full_day": "2026-11-28",
- "fetched_at_utc": "2026-11-29T07:51:30Z",
+ "as_of_last_full_day": "2026-11-29",
+ "fetched_at_utc": "2026-11-30T08:52:29Z",
  "current": {
-  "near_price_usd": 2.94,
-  "market_cap_usd": 3861815264.0,
-  "total_supply_near": 1313009444.9280448,
-  "circulating_supply_near": 1313009444.9280448,
-  "total_txns": 5492515599,
+  "near_price_usd": 3.0,
+  "market_cap_usd": 3935455002.0,
+  "total_supply_near": 1313084979.1201055,
+  "circulating_supply_near": 1313084979.1201055,
+  "total_txns": 5493074979,
   "tps": null,
-  "nodes_online": 344,
-  "volume_24h_usd": 159097426.0,
-  "change_24h_pct": -3.0805
+  "nodes_online": 342,
+  "volume_24h_usd": 381487509.0,
+  "change_24h_pct": 2.8181
  },
  "windows": {
   "7d": {
-   "volume": 934995576.0,
-   "fees": 1613205.0,
-   "revenue": 340165.0,
-   "holders_revenue": 340165.0
+   "volume": 938125360.0,
+   "fees": 1552104.0,
+   "revenue": 363040.0,
+   "holders_revenue": 363040.0
   },
   "30d": {
-   "volume": 4243074797.0,
-   "fees": 7901487.0,
-   "revenue": 1576756.0,
-   "holders_revenue": 1576756.0
+   "volume": 4140294553.0,
+   "fees": 7651701.0,
+   "revenue": 1550273.0,
+   "holders_revenue": 1550273.0
   },
   "90d": {
-   "volume": 12890131775.0,
-   "fees": 21235856.0,
-   "revenue": 5507605.0,
-   "holders_revenue": 5507605.0
+   "volume": 12855597240.0,
+   "fees": 21240277.0,
+   "revenue": 5532790.0,
+   "holders_revenue": 5532790.0
   },
   "365d": {
-   "volume": 33293767536.0,
-   "fees": 53973437.0,
-   "revenue": 9972094.05,
-   "holders_revenue": 8969946.05
+   "volume": 33329707901.0,
+   "fees": 54014489.0,
+   "revenue": 10021201.05,
+   "holders_revenue": 9019053.05
   },
   "all_time": {
-   "volume": 39989159833.0,
-   "fees": 65484758.98,
-   "revenue": 10740177.05,
-   "holders_revenue": 8969946.05
+   "volume": 40078284146.0,
+   "fees": 65622668.98,
+   "revenue": 10789284.05,
+   "holders_revenue": 9019053.05
   }
  },
  "take_rates": {
   "7d": {
-   "fees_per_volume": 0.00172536110481019,
-   "revenue_per_volume": 0.0003638145556316515,
-   "revenue_per_fees": 0.21086284756122128,
+   "fees_per_volume": 0.001654473982027306,
+   "revenue_per_volume": 0.00038698452837902174,
+   "revenue_per_fees": 0.23390185193775676,
    "buyback_per_revenue": 1.0
   },
   "30d": {
-   "fees_per_volume": 0.001862207804016706,
-   "revenue_per_volume": 0.0003716069302183456,
-   "revenue_per_fees": 0.1995518058816018,
+   "fees_per_volume": 0.0018481054673889527,
+   "revenue_per_volume": 0.00037443543693689465,
+   "revenue_per_fees": 0.20260501553837507,
    "buyback_per_revenue": 1.0
   },
   "90d": {
-   "fees_per_volume": 0.0016474506522257799,
-   "revenue_per_volume": 0.00042727297875121996,
-   "revenue_per_fees": 0.25935403781227373,
+   "fees_per_volume": 0.0016522201655409048,
+   "revenue_per_volume": 0.00043037984908120844,
+   "revenue_per_fees": 0.2604857742674448,
    "buyback_per_revenue": 1.0
   },
   "365d": {
-   "fees_per_volume": 0.001621127345880559,
-   "revenue_per_volume": 0.00029951834196046876,
-   "revenue_per_fees": 0.18475929279804806,
-   "buyback_per_revenue": 0.8995047584814947
+   "fees_per_volume": 0.0016206109324582287,
+   "revenue_per_volume": 0.0003006687331244008,
+   "revenue_per_fees": 0.18552801730661564,
+   "buyback_per_revenue": 0.8999972164015211
   },
   "all_time": {
-   "fees_per_volume": 0.0016375627608450135,
-   "revenue_per_volume": 0.0002685772117957065,
-   "revenue_per_fees": 0.16401033182820765,
-   "buyback_per_revenue": 0.8351767394746998
+   "fees_per_volume": 0.0016373622368898108,
+   "revenue_per_volume": 0.0002692052386947514,
+   "revenue_per_fees": 0.16441397793936544,
+   "buyback_per_revenue": 0.8359269260317602
   }
  },
  "value_capture": {
-  "market_cap_usd": 3861815264.0,
-  "circulating_supply_near": 1313009444.9280448,
-  "annualized_volume_usd_from_30d": 51624076696.833336,
-  "annualized_fees_usd_from_30d": 96134758.5,
-  "annualized_revenue_usd_from_30d": 19183864.666666668,
-  "annualized_buyback_usd_from_30d": 19183864.666666668,
-  "buyback_yield_on_mcap": 0.004967576995590504,
-  "price_to_annualized_revenue": 201.3053850776053,
-  "annualized_volume_per_usd_mcap": 13.367826570596241,
+  "market_cap_usd": 3935455002.0,
+  "circulating_supply_near": 1313084979.1201055,
+  "annualized_volume_usd_from_30d": 50373583728.166664,
+  "annualized_fees_usd_from_30d": 93095695.5,
+  "annualized_revenue_usd_from_30d": 18861654.833333332,
+  "annualized_buyback_usd_from_30d": 18861654.833333332,
+  "buyback_yield_on_mcap": 0.004792750729902344,
+  "price_to_annualized_revenue": 208.6484476985048,
+  "annualized_volume_per_usd_mcap": 12.799938940368213,
   "buyback_since": "2026-02-23",
-  "buyback_usd_since_start": 8969946.05,
-  "approx_near_bought_since_start": 3587399.898384028,
-  "approx_near_bought_pct_circulating": 0.0027321965673907426,
+  "buyback_usd_since_start": 9019053.05,
+  "approx_near_bought_since_start": 3603941.558147007,
+  "approx_near_bought_pct_circulating": 0.002744636954541966,
   "note": "approx_near_bought assumes each day's buyback USD was spent at that day's price; DefiLlama reports USD, not tokens."
  },
  "relations": {
   "volume_vs_price": {
-   "weekly_logchange_corr": -0.04942420654539759,
-   "n_weeks": 100,
+   "weekly_logchange_corr": -0.05040007206151909,
+   "n_weeks": 101,
    "lagged_corr": {
-    "-4": -0.18701594063402835,
-    "-3": 0.07135978530035605,
-    "-2": -0.007258482312591755,
-    "-1": 0.06397663182573163,
-    "0": -0.04942420654539759,
-    "1": 0.0518649207053464,
-    "2": -0.11378132825147477,
-    "3": -0.0005355888870281567,
-    "4": 0.07564704123973526
+    "-4": -0.18635844380993632,
+    "-3": 0.0765701176098068,
+    "-2": -0.0002997068371400899,
+    "-1": 0.06525225292115149,
+    "0": -0.05040007206151909,
+    "1": 0.051358216358263674,
+    "2": -0.11316868399646231,
+    "3": -0.0007035449877087897,
+    "4": 0.07593869329968331
    },
    "regression_price_on_flow": {
-    "slope": -0.01605203609639604,
-    "intercept": -0.004390023123908363,
-    "r": -0.04942420654539759,
-    "r2": 0.002442752192642122,
-    "n": 100,
-    "t_stat": -0.48987336789758595
+    "slope": -0.016357067678741205,
+    "intercept": -0.004081072912189106,
+    "r": -0.05040007206151909,
+    "r2": 0.0025401672638063174,
+    "n": 101,
+    "t_stat": -0.5021125156894991
    },
-   "log_level_corr_SPURIOUS_RISK": -0.5015196158788783
+   "log_level_corr_SPURIOUS_RISK": -0.49318790404771407
   },
   "revenue_vs_price": {
-   "weekly_logchange_corr": 0.154788978480195,
-   "n_weeks": 49,
+   "weekly_logchange_corr": 0.15440641648553627,
+   "n_weeks": 50,
    "lagged_corr": {
-    "-4": -0.13998072420076102,
-    "-3": 0.035667999622766594,
-    "-2": 0.20826440504310728,
-    "-1": -0.03769329789402768,
-    "0": 0.154788978480195,
-    "1": -0.13432103897329273,
-    "2": -0.15202328405650795,
-    "3": -0.042245809458171274,
-    "4": 0.01706142664147158
+    "-4": -0.13996951031137977,
+    "-3": 0.03503972250474631,
+    "-2": 0.2034641936482379,
+    "-1": -0.03701021401947145,
+    "0": 0.15440641648553627,
+    "1": -0.1349145584011891,
+    "2": -0.15206777163826563,
+    "3": -0.04302896536602796,
+    "4": 0.016948156618682014
    },
    "regression_price_on_flow": {
-    "slope": 0.013123334066396802,
-    "intercept": -0.0014919491960049198,
-    "r": 0.154788978480195,
-    "r2": 0.02395962785894227,
-    "n": 49,
-    "t_stat": 1.0741256118831584
+    "slope": 0.013093228214498485,
+    "intercept": -0.0009287738255770164,
+    "r": 0.15440641648553627,
+    "r2": 0.023841341451904887,
+    "n": 50,
+    "t_stat": 1.0827439285305551
    },
-   "log_level_corr_SPURIOUS_RISK": 0.1901685986574965
+   "log_level_corr_SPURIOUS_RISK": 0.1983534785629792
   },
   "volume_vs_price_pre_buyback": {
    "weekly_logchange_corr": -0.13602685607651124,
@@ -166,28 +166,28 @@
    "log_level_corr_SPURIOUS_RISK": -0.7836206338785726
   },
   "volume_vs_price_post_buyback": {
-   "weekly_logchange_corr": 0.2884985960753617,
-   "n_weeks": 38,
+   "weekly_logchange_corr": 0.2861220603838975,
+   "n_weeks": 39,
    "lagged_corr": {
-    "-4": -0.24381373873966145,
-    "-3": -0.2386376447004767,
-    "-2": 0.12890858866273147,
-    "-1": -0.04931601130307491,
-    "0": 0.2884985960753617,
-    "1": -0.15145900605973436,
-    "2": 0.3118950286321842,
-    "3": 0.1283509836519094,
-    "4": 0.05796806050088196
+    "-4": -0.23379911085553104,
+    "-3": -0.20171187180812541,
+    "-2": 0.1560791960648506,
+    "-1": -0.039462756088939156,
+    "0": 0.2861220603838975,
+    "1": -0.15149268864600676,
+    "2": 0.3101019886793181,
+    "3": 0.12839964209206675,
+    "4": 0.05771894378573037
    },
    "regression_price_on_flow": {
-    "slope": 0.22824144264009658,
-    "intercept": 0.019359401094241023,
-    "r": 0.2884985960753617,
-    "r2": 0.08323143993745472,
-    "n": 38,
-    "t_stat": 1.8078612617355592
+    "slope": 0.22477996999269687,
+    "intercept": 0.020310481664509314,
+    "r": 0.2861220603838975,
+    "r2": 0.08186583343832668,
+    "n": 39,
+    "t_stat": 1.8163482977846777
    },
-   "log_level_corr_SPURIOUS_RISK": 0.8012046336694129
+   "log_level_corr_SPURIOUS_RISK": 0.8040523766260127
   }
  },
  "robustness": {
@@ -196,213 +196,213 @@
    {
     "label": "all weeks, volume >= $0M/week",
     "first_week": "2024-12-23",
-    "last_week": "2026-11-16",
-    "n_weeks": 100,
-    "naive_corr_dvol_near": -0.049424206545397614,
-    "market_beta": 1.189872279980977,
-    "market_model_r2": 0.390787766087517,
-    "corr_dvol_vs_market_adjusted_near": 0.0363935468495629,
-    "dvol_coef_controlled": 0.009370952787126696,
-    "dvol_t_newey_west_controlled": 0.45679323735884014,
-    "dvol_t_newey_west_btc_eth": 0.5553277471319732,
-    "corr_dvol_vs_market": -0.12450224868158506,
+    "last_week": "2026-11-23",
+    "n_weeks": 101,
+    "naive_corr_dvol_near": -0.050400072061519086,
+    "market_beta": 1.1888385680041014,
+    "market_model_r2": 0.3900011369504406,
+    "corr_dvol_vs_market_adjusted_near": 0.034327397807774954,
+    "dvol_coef_controlled": 0.00883628033479822,
+    "dvol_t_newey_west_controlled": 0.4304097821635117,
+    "dvol_t_newey_west_btc_eth": 0.5242985970718147,
+    "corr_dvol_vs_market": -0.12363573104744129,
     "naive_regression": {
-     "n": 100,
-     "r2": 0.002442752192642117,
+     "n": 101,
+     "r2": 0.0025401672638064587,
      "coef": {
-      "intercept": -0.004390023123908363,
-      "dvol": -0.016052036096396043
+      "intercept": -0.004081072912189105,
+      "dvol": -0.016357067678741205
      },
      "t_plain": {
-      "intercept": -0.31191674952719195,
-      "dvol": -0.4898733678975862
+      "intercept": -0.293006030607291,
+      "dvol": -0.502112515689499
      },
      "t_newey_west": {
-      "intercept": -0.3104105568561409,
-      "dvol": -0.5451444287661575
+      "intercept": -0.2919893028647503,
+      "dvol": -0.556349105785857
      }
     },
     "controlled_regression": {
-     "n": 100,
-     "r2": 0.39160736621876113,
+     "n": 101,
+     "r2": 0.39073109951462415,
      "coef": {
-      "intercept": 0.0008188061522329761,
-      "mkt": 1.19670982802425,
-      "dvol": 0.009370952787126696
+      "intercept": 0.0013224959129544108,
+      "mkt": 1.195246665974802,
+      "dvol": 0.00883628033479822
      },
      "t_plain": {
-      "intercept": 0.07398202029711436,
-      "mkt": 7.876994922034587,
-      "dvol": 0.3614888475352707
+      "intercept": 0.1206392331207868,
+      "mkt": 7.901894477942873,
+      "dvol": 0.3426563832704457
      },
      "t_newey_west": {
-      "intercept": 0.0724563281885614,
-      "mkt": 9.336667918460487,
-      "dvol": 0.45679323735884014
+      "intercept": 0.11788982406231277,
+      "mkt": 9.341669395785951,
+      "dvol": 0.4304097821635117
      }
     },
     "controlled_regression_btc_eth": {
-     "n": 100,
-     "r2": 0.3917892791257426,
+     "n": 101,
+     "r2": 0.390899386019542,
      "coef": {
-      "intercept": 0.0006840830229722726,
-      "btc": 0.5376868838287181,
-      "eth": 0.6341099805332919,
-      "dvol": 0.01063752426513392
+      "intercept": 0.0011956600152537391,
+      "btc": 0.539258229539052,
+      "eth": 0.6320147746210896,
+      "dvol": 0.01005175526804154
      },
      "t_plain": {
-      "intercept": 0.06134258043229648,
-      "btc": 1.4687708009927178,
-      "eth": 2.8258774284500774,
-      "dvol": 0.3924563971982803
+      "intercept": 0.10825887394022696,
+      "btc": 1.4793041590784317,
+      "eth": 2.828978624467801,
+      "dvol": 0.3728512727784675
      },
      "t_newey_west": {
-      "intercept": 0.05947029762447584,
-      "btc": 2.1518472266891098,
-      "eth": 4.952280163959152,
-      "dvol": 0.5553277471319732
+      "intercept": 0.10475883098236644,
+      "btc": 2.1605170101601767,
+      "eth": 4.943639023696299,
+      "dvol": 0.5242985970718147
      }
     }
    },
    {
     "label": "all weeks, volume >= $25M/week",
     "first_week": "2025-06-23",
-    "last_week": "2026-11-16",
-    "n_weeks": 74,
-    "naive_corr_dvol_near": 0.16085409347638252,
-    "market_beta": 1.1197822097294319,
-    "market_model_r2": 0.3347058399528695,
-    "corr_dvol_vs_market_adjusted_near": 0.19324221565251215,
-    "dvol_coef_controlled": 0.07407432857381469,
-    "dvol_t_newey_west_controlled": 1.7665278372442115,
-    "dvol_t_newey_west_btc_eth": 1.7288371233412532,
-    "corr_dvol_vs_market": 0.005591660075211352,
+    "last_week": "2026-11-23",
+    "n_weeks": 75,
+    "naive_corr_dvol_near": 0.15943334318862246,
+    "market_beta": 1.118735393593702,
+    "market_model_r2": 0.33409771631923335,
+    "corr_dvol_vs_market_adjusted_near": 0.19059239960847435,
+    "dvol_coef_controlled": 0.07296380616730785,
+    "dvol_t_newey_west_controlled": 1.7417637522325853,
+    "dvol_t_newey_west_btc_eth": 1.7010741393083184,
+    "corr_dvol_vs_market": 0.00675512081644203,
     "naive_regression": {
-     "n": 74,
-     "r2": 0.025874039388108727,
+     "n": 75,
+     "r2": 0.025418990920301088,
      "coef": {
-      "intercept": 0.002084622617743269,
-      "dvol": 0.07559227188288402
+      "intercept": 0.002565432359462575,
+      "dvol": 0.07479214449290641
      },
      "t_plain": {
-      "intercept": 0.12550741342195537,
-      "dvol": 1.3829000964898108
+      "intercept": 0.15664432373911158,
+      "dvol": 1.379849151568333
      },
      "t_newey_west": {
-      "intercept": 0.12554470053550282,
-      "dvol": 1.7425707845341132
+      "intercept": 0.1568517629329073,
+      "dvol": 1.7266328684271501
      }
     },
     "controlled_regression": {
-     "n": 74,
-     "r2": 0.3595503997970969,
+     "n": 75,
+     "r2": 0.3582880287899145,
      "coef": {
-      "intercept": 0.008444042130109691,
-      "mkt": 1.11807626434288,
-      "dvol": 0.07407432857381469
+      "intercept": 0.00910467719432397,
+      "mkt": 1.1167018457547044,
+      "dvol": 0.07296380616730785
      },
      "t_plain": {
-      "intercept": 0.620773882457914,
-      "mkt": 6.082041999085695,
-      "dvol": 1.6595958816098515
+      "intercept": 0.6782320474654657,
+      "mkt": 6.111289790798685,
+      "dvol": 1.6474677307913799
      },
      "t_newey_west": {
-      "intercept": 0.6146991429637538,
-      "mkt": 7.196127239034692,
-      "dvol": 1.7665278372442115
+      "intercept": 0.6691342925844844,
+      "mkt": 7.198895585591638,
+      "dvol": 1.7417637522325853
      }
     },
     "controlled_regression_btc_eth": {
-     "n": 74,
-     "r2": 0.36492814679182284,
+     "n": 75,
+     "r2": 0.3638171872451511,
      "coef": {
-      "intercept": 0.010213729104051838,
-      "btc": 0.9272658668811912,
-      "eth": 0.3219104010887295,
-      "dvol": 0.07093204720886055
+      "intercept": 0.010862837462775554,
+      "btc": 0.9316760613693861,
+      "eth": 0.3180019142851623,
+      "dvol": 0.06983860002001034
      },
      "t_plain": {
-      "intercept": 0.7383105536516789,
-      "btc": 1.9037300767999983,
-      "eth": 1.0012939931198674,
-      "dvol": 1.578084353139985
+      "intercept": 0.7961162368791601,
+      "btc": 1.9249676956130404,
+      "eth": 0.9956645572822646,
+      "dvol": 1.5664301091788988
      },
      "t_newey_west": {
-      "intercept": 0.6998691863587345,
-      "btc": 2.2565601645894167,
-      "eth": 1.262977952923587,
-      "dvol": 1.7288371233412532
+      "intercept": 0.7522954591687653,
+      "btc": 2.272009082889525,
+      "eth": 1.2506778933604832,
+      "dvol": 1.7010741393083184
      }
     }
    },
    {
     "label": "all weeks, volume >= $100M/week",
     "first_week": "2025-09-15",
-    "last_week": "2026-11-16",
-    "n_weeks": 62,
-    "naive_corr_dvol_near": 0.193495468799116,
-    "market_beta": 1.0675373209411183,
-    "market_model_r2": 0.28081529821800655,
-    "corr_dvol_vs_market_adjusted_near": 0.22291727563757543,
-    "dvol_coef_controlled": 0.09916839812212587,
-    "dvol_t_newey_west_controlled": 1.6994641026904218,
-    "dvol_t_newey_west_btc_eth": 1.5478771485194782,
-    "corr_dvol_vs_market": 0.008399402593522754,
+    "last_week": "2026-11-23",
+    "n_weeks": 63,
+    "naive_corr_dvol_near": 0.19137143024912373,
+    "market_beta": 1.0671543679791917,
+    "market_model_r2": 0.2804837456095295,
+    "corr_dvol_vs_market_adjusted_near": 0.2200632363055433,
+    "dvol_coef_controlled": 0.09770500141911534,
+    "dvol_t_newey_west_controlled": 1.6782812593969103,
+    "dvol_t_newey_west_btc_eth": 1.5249717607506543,
+    "corr_dvol_vs_market": 0.008882662662868576,
     "naive_regression": {
-     "n": 62,
-     "r2": 0.03744049644578973,
+     "n": 63,
+     "r2": 0.036623024315595054,
      "coef": {
-      "intercept": -0.0030249110153984554,
-      "dvol": 0.10149613623825719
+      "intercept": -0.0023160989279344046,
+      "dvol": 0.10015942667020103
      },
      "t_plain": {
-      "intercept": -0.1628485414281858,
-      "dvol": 1.5276808386442333
+      "intercept": -0.12677006476402225,
+      "dvol": 1.522803578973137
      },
      "t_newey_west": {
-      "intercept": -0.16154087046266935,
-      "dvol": 1.9927097581984698
+      "intercept": -0.1257725559143065,
+      "dvol": 1.9672254260026485
      }
     },
     "controlled_regression": {
-     "n": 62,
-     "r2": 0.31655562628661005,
+     "n": 63,
+     "r2": 0.31533110451684054,
      "coef": {
-      "intercept": 0.011454209301441802,
-      "mkt": 1.0643383104033106,
-      "dvol": 0.09916839812212587
+      "intercept": 0.012223662806904198,
+      "mkt": 1.0638130436381212,
+      "dvol": 0.09770500141911534
      },
      "t_plain": {
-      "intercept": 0.713337100645663,
-      "mkt": 4.908695685395795,
-      "dvol": 1.7565223771437235
+      "intercept": 0.7733446445835378,
+      "mkt": 4.942083808333874,
+      "dvol": 1.7475123763430682
      },
      "t_newey_west": {
-      "intercept": 0.6879138952825474,
-      "mkt": 5.499343107671605,
-      "dvol": 1.6994641026904218
+      "intercept": 0.7420506664577027,
+      "mkt": 5.500441902676648,
+      "dvol": 1.6782812593969103
      }
     },
     "controlled_regression_btc_eth": {
-     "n": 62,
-     "r2": 0.34334545435102237,
+     "n": 63,
+     "r2": 0.34234283082684036,
      "coef": {
-      "intercept": 0.00991244325515793,
-      "btc": 1.7502554358649771,
-      "eth": -0.3687481608084779,
-      "dvol": 0.08804413374128195
+      "intercept": 0.010615430700360641,
+      "btc": 1.755145778988505,
+      "eth": -0.372786414745706,
+      "dvol": 0.08664791830653806
      },
      "t_plain": {
-      "intercept": 0.623185877842084,
-      "btc": 2.1903407840032294,
-      "eth": -0.6193301983178284,
-      "dvol": 1.5643604432075566
+      "intercept": 0.6780358276171561,
+      "btc": 2.213405159658237,
+      "eth": -0.6309654938143714,
+      "dvol": 1.5552280745914264
      },
      "t_newey_west": {
-      "intercept": 0.6263756969420299,
-      "btc": 2.561513569018035,
-      "eth": -0.7266851122837942,
-      "dvol": 1.5478771485194782
+      "intercept": 0.6778391202783118,
+      "btc": 2.571723039342356,
+      "eth": -0.7350561412202435,
+      "dvol": 1.5249717607506543
      }
     }
    },
@@ -480,71 +480,71 @@
    {
     "label": "post-buyback (>= 2026-02-23)",
     "first_week": "2026-02-23",
-    "last_week": "2026-11-16",
-    "n_weeks": 39,
-    "naive_corr_dvol_near": 0.2981751975066761,
-    "market_beta": 1.028563217691197,
-    "market_model_r2": 0.2416447253249705,
-    "corr_dvol_vs_market_adjusted_near": 0.2978633662699094,
-    "dvol_coef_controlled": 0.1985957199596869,
-    "dvol_t_newey_west_controlled": 1.6270486683025105,
-    "dvol_t_newey_west_btc_eth": 1.6105040630862115,
-    "corr_dvol_vs_market": 0.07889979515097818,
+    "last_week": "2026-11-23",
+    "n_weeks": 40,
+    "naive_corr_dvol_near": 0.29588485897944417,
+    "market_beta": 1.0274932006226016,
+    "market_model_r2": 0.2413776861217588,
+    "corr_dvol_vs_market_adjusted_near": 0.2934289424316308,
+    "dvol_coef_controlled": 0.1943492531700372,
+    "dvol_t_newey_west_controlled": 1.6036481510223963,
+    "dvol_t_newey_west_btc_eth": 1.5929516766775014,
+    "corr_dvol_vs_market": 0.08205013437524897,
     "naive_regression": {
-     "n": 39,
-     "r2": 0.08890844840814527,
+     "n": 40,
+     "r2": 0.08754784977328534,
      "coef": {
-      "intercept": 0.01924597086832628,
-      "dvol": 0.22686940938730193
+      "intercept": 0.020201996494857564,
+      "dvol": 0.22348902933485057
      },
      "t_plain": {
-      "intercept": 0.8178463484656384,
-      "dvol": 1.9001652341254751
+      "intercept": 0.8826191558681328,
+      "dvol": 1.9094552770076159
      },
      "t_newey_west": {
-      "intercept": 0.8380543410248984,
-      "dvol": 1.8491563917691132
+      "intercept": 0.9009567732341175,
+      "dvol": 1.8276308477622338
      }
     },
     "controlled_regression": {
-     "n": 39,
-     "r2": 0.3093494394915819,
+     "n": 40,
+     "r2": 0.3071381947424575,
      "coef": {
-      "intercept": 0.023622362669068017,
-      "mkt": 0.9854725061973671,
-      "dvol": 0.1985957199596869
+      "intercept": 0.02483116351592997,
+      "mkt": 0.9833403139865651,
+      "dvol": 0.1943492531700372
      },
      "t_plain": {
-      "intercept": 1.1350634571149987,
-      "mkt": 3.3897544811866336,
-      "dvol": 1.878587899287068
+      "intercept": 1.2257385492328892,
+      "mkt": 3.4243975053368865,
+      "dvol": 1.8739592092154276
      },
      "t_newey_west": {
-      "intercept": 1.1221186308952915,
-      "mkt": 3.22767443435359,
-      "dvol": 1.6270486683025105
+      "intercept": 1.195693496829489,
+      "mkt": 3.2410498714719704,
+      "dvol": 1.6036481510223963
      }
     },
     "controlled_regression_btc_eth": {
-     "n": 39,
-     "r2": 0.3455440904711592,
+     "n": 40,
+     "r2": 0.34383400565203304,
      "coef": {
-      "intercept": 0.023674914331288995,
-      "btc": 2.042713682463531,
-      "eth": -0.6831252355420379,
-      "dvol": 0.19983882634257388
+      "intercept": 0.024737851626998084,
+      "btc": 2.051782873282862,
+      "eth": -0.6916535151979872,
+      "dvol": 0.19611398916685568
      },
      "t_plain": {
-      "intercept": 1.1522752951520652,
-      "btc": 1.8185470601286489,
-      "eth": -0.7968710270435998,
-      "dvol": 1.9146850721873496
+      "intercept": 1.2377337791944485,
+      "btc": 1.8507747690597482,
+      "eth": -0.8176391309798654,
+      "dvol": 1.9165519155165354
      },
      "t_newey_west": {
-      "intercept": 1.1794563377022473,
-      "btc": 2.5397243702407075,
-      "eth": -1.313803396880849,
-      "dvol": 1.6105040630862115
+      "intercept": 1.2505297072491524,
+      "btc": 2.5591350938971678,
+      "eth": -1.3379234553228103,
+      "dvol": 1.5929516766775014
      }
     }
    },
@@ -1146,6 +1146,13 @@
     "market_adjusted_corr": 0.18035091265195058,
     "dvol_t_nw": 0.8800992476448525,
     "market_beta": 1.069762551613161
+   },
+   {
+    "week_end": "2026-11-23",
+    "naive_corr": 0.273541150344501,
+    "market_adjusted_corr": 0.2065690963618758,
+    "dvol_t_nw": 0.9527910228327088,
+    "market_beta": 1.0559653481180844
    }
   ]
  },
@@ -1153,29 +1160,29 @@
   {
    "token": "Hyperliquid",
    "gecko_id": "coingecko:hyperliquid",
-   "market_cap_usd": 14963619110.943184,
-   "holders_revenue_30d_usd": 77419919.0,
-   "annualized_holders_revenue_usd": 941942347.8333334,
-   "mcap_to_annual_buyback": 15.885918225635223,
-   "last_day": "2026-11-28"
+   "market_cap_usd": 15785306411.508495,
+   "holders_revenue_30d_usd": 73716457.0,
+   "annualized_holders_revenue_usd": 896883560.1666666,
+   "mcap_to_annual_buyback": 17.60017365975036,
+   "last_day": "2026-11-29"
   },
   {
    "token": "pump.fun",
    "gecko_id": "coingecko:pump-fun",
-   "market_cap_usd": 904251793.053098,
-   "holders_revenue_30d_usd": 16962307.0,
-   "annualized_holders_revenue_usd": 206374735.16666666,
-   "mcap_to_annual_buyback": 4.3816012280904015,
-   "last_day": "2026-11-28"
+   "market_cap_usd": 932285178.9020878,
+   "holders_revenue_30d_usd": 16719600.0,
+   "annualized_holders_revenue_usd": 203421800.0,
+   "mcap_to_annual_buyback": 4.583015089346804,
+   "last_day": "2026-11-29"
   },
   {
    "token": "Jupiter",
    "gecko_id": "coingecko:jupiter-exchange-solana",
-   "market_cap_usd": 782149732.3255591,
-   "holders_revenue_30d_usd": 4124959.19,
-   "annualized_holders_revenue_usd": 50187003.47833333,
-   "mcap_to_annual_buyback": 15.584706759056212,
-   "last_day": "2026-11-28"
+   "market_cap_usd": 815403117.0535724,
+   "holders_revenue_30d_usd": 4049906.19,
+   "annualized_holders_revenue_usd": 49273858.644999996,
+   "mcap_to_annual_buyback": 16.548391773582246,
+   "last_day": "2026-11-29"
   }
  ],
  "weekly": [
@@ -2289,6 +2296,17 @@
    "tvl": 133026989.0,
    "btc": 60121.30168956966,
    "eth": 1682.8520025853304
+  },
+  {
+   "week": "2026-11-23",
+   "volume": 938125360.0,
+   "fees": 1552104.0,
+   "revenue": 363040.0,
+   "holders_revenue": 363040.0,
+   "price": 2.967267932415869,
+   "tvl": 135711350.0,
+   "btc": 59331.44831840097,
+   "eth": 1646.134253796741
   }
  ],
  "monthly": [
@@ -2501,12 +2519,12 @@
   },
   {
    "month": "2026-11",
-   "days": 28,
-   "volume": 3977736949.0,
-   "fees": 7388499.0,
-   "revenue": 1454649.0,
-   "holders_revenue": 1454649.0,
-   "avg_price": 3.419820085086674
+   "days": 29,
+   "volume": 4066861262.0,
+   "fees": 7526409.0,
+   "revenue": 1503756.0,
+   "holders_revenue": 1503756.0,
+   "avg_price": 3.4042148384428534
   }
  ],
  "caveats": [

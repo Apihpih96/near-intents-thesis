@@ -1,50 +1,50 @@
 {
  "formula": "value_supported = annual_volume*(1+volume_growth) * take_rate*take_rate_multiplier * buyback_share * multiple",
  "baseline": {
-  "annual_volume_usd": 51624076696.833336,
-  "take_rate": 0.00042727297875121996,
+  "annual_volume_usd": 50373583728.166664,
+  "take_rate": 0.00043037984908120844,
   "buyback_share": 1.0,
-  "market_cap_usd": 3861815264.0,
-  "circulating_supply_near": 1313009444.9280448,
-  "near_price_usd": 2.94,
-  "total_supply_near": 1313009444.9280448,
-  "annual_buyback_usd_now": 19183864.666666668,
-  "market_implied_buyback_multiple": 201.3053850776053
+  "market_cap_usd": 3935455002.0,
+  "circulating_supply_near": 1313084979.1201055,
+  "near_price_usd": 3.0,
+  "total_supply_near": 1313084979.1201055,
+  "annual_buyback_usd_now": 18861654.833333332,
+  "market_implied_buyback_multiple": 208.6484476985048
  },
  "assumptions_file": "model/assumptions.yaml",
  "issuance": {
   "annual_issuance_rate": 0.025,
-  "annual_issuance_usd_at_current_price": 96506194.20221129,
-  "buyback_vs_issuance_now": 0.1987837653868139,
+  "annual_issuance_usd_at_current_price": 98481373.43400791,
+  "buyback_vs_issuance_now": 0.19152509937295373,
   "note": "Max-issuance upper bound (rate x total supply x price). Bought-back NEAR is held, not burned [S1][S5]."
  },
  "comparables": [
   {
    "token": "Hyperliquid",
    "gecko_id": "coingecko:hyperliquid",
-   "market_cap_usd": 14963619110.943184,
-   "holders_revenue_30d_usd": 77419919.0,
-   "annualized_holders_revenue_usd": 941942347.8333334,
-   "mcap_to_annual_buyback": 15.885918225635223,
-   "last_day": "2026-11-28"
+   "market_cap_usd": 15785306411.508495,
+   "holders_revenue_30d_usd": 73716457.0,
+   "annualized_holders_revenue_usd": 896883560.1666666,
+   "mcap_to_annual_buyback": 17.60017365975036,
+   "last_day": "2026-11-29"
   },
   {
    "token": "pump.fun",
    "gecko_id": "coingecko:pump-fun",
-   "market_cap_usd": 904251793.053098,
-   "holders_revenue_30d_usd": 16962307.0,
-   "annualized_holders_revenue_usd": 206374735.16666666,
-   "mcap_to_annual_buyback": 4.3816012280904015,
-   "last_day": "2026-11-28"
+   "market_cap_usd": 932285178.9020878,
+   "holders_revenue_30d_usd": 16719600.0,
+   "annualized_holders_revenue_usd": 203421800.0,
+   "mcap_to_annual_buyback": 4.583015089346804,
+   "last_day": "2026-11-29"
   },
   {
    "token": "Jupiter",
    "gecko_id": "coingecko:jupiter-exchange-solana",
-   "market_cap_usd": 782149732.3255591,
-   "holders_revenue_30d_usd": 4124959.19,
-   "annualized_holders_revenue_usd": 50187003.47833333,
-   "mcap_to_annual_buyback": 15.584706759056212,
-   "last_day": "2026-11-28"
+   "market_cap_usd": 815403117.0535724,
+   "holders_revenue_30d_usd": 4049906.19,
+   "annualized_holders_revenue_usd": 49273858.644999996,
+   "mcap_to_annual_buyback": 16.548391773582246,
+   "last_day": "2026-11-29"
   }
  ],
  "scenarios": {
@@ -56,15 +56,15 @@
     "multiple": 6,
     "buyback_share_used": 0.5
    },
-   "annual_volume_usd": 25812038348.416668,
-   "annual_captured_revenue_usd": 8271589.884576533,
-   "annual_buyback_usd": 4135794.9422882665,
-   "annual_buyback_pct_of_mcap": 0.0010709458271715678,
-   "annual_near_bought_at_current_price": 1406732.9735674376,
-   "value_supported_usd": 24814769.6537296,
-   "value_supported_per_near_usd": 0.018899155485579536,
-   "share_of_current_mcap_supported": 0.006425674963029407,
-   "buyback_vs_issuance": 0.042855227858456996
+   "annual_volume_usd": 25186791864.083332,
+   "annual_captured_revenue_usd": 8129915.760977995,
+   "annual_buyback_usd": 4064957.8804889973,
+   "annual_buyback_pct_of_mcap": 0.0010329067105133165,
+   "annual_near_bought_at_current_price": 1354985.960162999,
+   "value_supported_usd": 24389747.282933984,
+   "value_supported_per_near_usd": 0.018574386022812844,
+   "share_of_current_mcap_supported": 0.006197440263079899,
+   "buyback_vs_issuance": 0.04127641338402854
   },
   "base": {
    "inputs": {
@@ -74,15 +74,15 @@
     "multiple": 26,
     "buyback_share_used": 1.0
    },
-   "annual_volume_usd": 51624076696.833336,
-   "annual_captured_revenue_usd": 22057573.02553742,
-   "annual_buyback_usd": 22057573.02553742,
-   "annual_buyback_pct_of_mcap": 0.005711711078248361,
-   "annual_near_bought_at_current_price": 7502575.859026333,
-   "value_supported_usd": 573496898.663973,
-   "value_supported_per_near_usd": 0.4367804823333937,
-   "share_of_current_mcap_supported": 0.1485044880344574,
-   "buyback_vs_issuance": 0.22856121524510398
+   "annual_volume_usd": 50373583728.166664,
+   "annual_captured_revenue_usd": 21679775.362607986,
+   "annual_buyback_usd": 21679775.362607986,
+   "annual_buyback_pct_of_mcap": 0.0055088357894043545,
+   "annual_near_bought_at_current_price": 7226591.787535995,
+   "value_supported_usd": 563674159.4278076,
+   "value_supported_per_near_usd": 0.4292746991938968,
+   "share_of_current_mcap_supported": 0.1432297305245132,
+   "buyback_vs_issuance": 0.22014087138148558
   },
   "bull": {
    "inputs": {
@@ -92,15 +92,15 @@
     "multiple": 37,
     "buyback_share_used": 1.0
    },
-   "annual_volume_usd": 103248153393.66667,
-   "annual_captured_revenue_usd": 59555447.168951035,
-   "annual_buyback_usd": 59555447.168951035,
-   "annual_buyback_pct_of_mcap": 0.015421619911270576,
-   "annual_near_bought_at_current_price": 20256954.8193711,
-   "value_supported_usd": 2203551545.2511883,
-   "value_supported_per_near_usd": 1.6782450071194628,
-   "share_of_current_mcap_supported": 0.5705999367170113,
-   "buyback_vs_issuance": 0.6171152811617807
+   "annual_volume_usd": 100747167456.33333,
+   "annual_captured_revenue_usd": 58535393.47904157,
+   "annual_buyback_usd": 58535393.47904157,
+   "annual_buyback_pct_of_mcap": 0.01487385663139176,
+   "annual_near_bought_at_current_price": 19511797.82634719,
+   "value_supported_usd": 2165809558.724538,
+   "value_supported_per_near_usd": 1.6494054788257806,
+   "share_of_current_mcap_supported": 0.5503326953614951,
+   "buyback_vs_issuance": 0.5943803527300111
   }
  }
 }
