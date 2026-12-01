@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-11-30T08:52:29Z",
+ "fetched_at_utc": "2026-12-01T16:29:34Z",
  "columns": [
   "date",
   "volume",
@@ -7890,7 +7890,7 @@
   {
    "date": "2026-11-25",
    "volume": 162900649.0,
-   "fees": 310407.0,
+   "fees": 312838.0,
    "revenue": 72123.0,
    "holders_revenue": 72123.0,
    "price": 2.886004693283163,
@@ -7923,9 +7923,9 @@
   {
    "date": "2026-11-28",
    "volume": 79765776.0,
-   "fees": 142044.0,
-   "revenue": 31842.0,
-   "holders_revenue": 31842.0,
+   "fees": 142716.0,
+   "revenue": 31660.0,
+   "holders_revenue": 31660.0,
    "price": 3.018635796776052,
    "tvl": 139586966.0,
    "btc": 59871.669109636554,
@@ -7934,9 +7934,9 @@
   {
    "date": "2026-11-29",
    "volume": 89124313.0,
-   "fees": 6171.0,
-   "revenue": 48092.0,
-   "holders_revenue": 48092.0,
+   "fees": 196303.0,
+   "revenue": 47508.0,
+   "holders_revenue": 47508.0,
    "price": 2.967267932415869,
    "tvl": 135711350.0,
    "btc": 59331.44831840097,
@@ -7944,54 +7944,65 @@
   },
   {
    "date": "2026-11-30",
+   "volume": 132839340.0,
+   "fees": 259935.0,
+   "revenue": 47323.0,
+   "holders_revenue": 47323.0,
+   "price": 2.9603924279159024,
+   "tvl": 135136598.0,
+   "btc": 59962.53877745269,
+   "eth": 1654.8389922644114
+  },
+  {
+   "date": "2026-12-01",
    "volume": null,
    "fees": null,
    "revenue": null,
    "holders_revenue": null,
-   "price": 2.9603924279159024,
-   "tvl": 137396806.0,
-   "btc": 59962.53877745269,
-   "eth": 1654.8389922644114
+   "price": 3.13672955969842,
+   "tvl": 146621963.0,
+   "btc": 59551.72759038619,
+   "eth": 1663.6669361372897
   }
  ],
  "current": {
-  "near_price_usd": 3.0,
-  "market_cap_usd": 3935455002.0,
-  "total_supply_near": 1313084979.1201055,
-  "circulating_supply_near": 1313084979.1201055,
-  "total_txns": 5493074979,
+  "near_price_usd": 3.23,
+  "market_cap_usd": 4238634522.0,
+  "total_supply_near": 1313211459.7220557,
+  "circulating_supply_near": 1313211459.7220557,
+  "total_txns": 5493696725,
   "tps": null,
-  "nodes_online": 342,
-  "volume_24h_usd": 381487509.0,
-  "change_24h_pct": 2.8181
+  "nodes_online": 344,
+  "volume_24h_usd": 593603164.0,
+  "change_24h_pct": 8.572
  },
  "comparables": [
   {
    "token": "Hyperliquid",
    "gecko_id": "coingecko:hyperliquid",
-   "market_cap_usd": 15785306411.508495,
-   "holders_revenue_30d_usd": 73716457.0,
-   "annualized_holders_revenue_usd": 896883560.1666666,
-   "mcap_to_annual_buyback": 17.60017365975036,
-   "last_day": "2026-11-29"
+   "market_cap_usd": 16399205468.304499,
+   "holders_revenue_30d_usd": 77725341.0,
+   "annualized_holders_revenue_usd": 945658315.5,
+   "mcap_to_annual_buyback": 17.3415759154338,
+   "last_day": "2026-11-30"
   },
   {
    "token": "pump.fun",
    "gecko_id": "coingecko:pump-fun",
-   "market_cap_usd": 932285178.9020878,
-   "holders_revenue_30d_usd": 16719600.0,
-   "annualized_holders_revenue_usd": 203421800.0,
-   "mcap_to_annual_buyback": 4.583015089346804,
-   "last_day": "2026-11-29"
+   "market_cap_usd": 1024842784.8053313,
+   "holders_revenue_30d_usd": 16698404.0,
+   "annualized_holders_revenue_usd": 203163915.33333334,
+   "mcap_to_annual_buyback": 5.044413438891745,
+   "last_day": "2026-11-30"
   },
   {
    "token": "Jupiter",
    "gecko_id": "coingecko:jupiter-exchange-solana",
-   "market_cap_usd": 815403117.0535724,
-   "holders_revenue_30d_usd": 4049906.19,
-   "annualized_holders_revenue_usd": 49273858.644999996,
-   "mcap_to_annual_buyback": 16.548391773582246,
-   "last_day": "2026-11-29"
+   "market_cap_usd": 820988386.1584855,
+   "holders_revenue_30d_usd": 4023324.0,
+   "annualized_holders_revenue_usd": 48950442.0,
+   "mcap_to_annual_buyback": 16.77182784495563,
+   "last_day": "2026-11-30"
   }
  ]
 }

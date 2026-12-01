@@ -1,95 +1,95 @@
 {
- "as_of_last_full_day": "2026-11-29",
- "fetched_at_utc": "2026-11-30T08:52:29Z",
+ "as_of_last_full_day": "2026-11-30",
+ "fetched_at_utc": "2026-12-01T16:29:34Z",
  "current": {
-  "near_price_usd": 3.0,
-  "market_cap_usd": 3935455002.0,
-  "total_supply_near": 1313084979.1201055,
-  "circulating_supply_near": 1313084979.1201055,
-  "total_txns": 5493074979,
+  "near_price_usd": 3.23,
+  "market_cap_usd": 4238634522.0,
+  "total_supply_near": 1313211459.7220557,
+  "circulating_supply_near": 1313211459.7220557,
+  "total_txns": 5493696725,
   "tps": null,
-  "nodes_online": 342,
-  "volume_24h_usd": 381487509.0,
-  "change_24h_pct": 2.8181
+  "nodes_online": 344,
+  "volume_24h_usd": 593603164.0,
+  "change_24h_pct": 8.572
  },
  "windows": {
   "7d": {
-   "volume": 938125360.0,
-   "fees": 1552104.0,
-   "revenue": 363040.0,
-   "holders_revenue": 363040.0
+   "volume": 869832932.0,
+   "fees": 1607109.0,
+   "revenue": 326226.0,
+   "holders_revenue": 326226.0
   },
   "30d": {
-   "volume": 4140294553.0,
-   "fees": 7651701.0,
-   "revenue": 1550273.0,
-   "holders_revenue": 1550273.0
+   "volume": 4199700602.0,
+   "fees": 7979579.0,
+   "revenue": 1550313.0,
+   "holders_revenue": 1550313.0
   },
   "90d": {
-   "volume": 12855597240.0,
-   "fees": 21240277.0,
-   "revenue": 5532790.0,
-   "holders_revenue": 5532790.0
+   "volume": 12857116030.0,
+   "fees": 21579932.0,
+   "revenue": 5556336.0,
+   "holders_revenue": 5556336.0
   },
   "365d": {
-   "volume": 33329707901.0,
-   "fees": 54014489.0,
-   "revenue": 10021201.05,
-   "holders_revenue": 9019053.05
+   "volume": 33409474007.0,
+   "fees": 54375101.0,
+   "revenue": 10067758.05,
+   "holders_revenue": 9065610.05
   },
   "all_time": {
-   "volume": 40078284146.0,
-   "fees": 65622668.98,
-   "revenue": 10789284.05,
-   "holders_revenue": 9019053.05
+   "volume": 40211123486.0,
+   "fees": 66075838.98,
+   "revenue": 10835841.05,
+   "holders_revenue": 9065610.05
   }
  },
  "take_rates": {
   "7d": {
-   "fees_per_volume": 0.001654473982027306,
-   "revenue_per_volume": 0.00038698452837902174,
-   "revenue_per_fees": 0.23390185193775676,
+   "fees_per_volume": 0.0018476065240537478,
+   "revenue_per_volume": 0.00037504443439490286,
+   "revenue_per_fees": 0.202989342975492,
    "buyback_per_revenue": 1.0
   },
   "30d": {
-   "fees_per_volume": 0.0018481054673889527,
-   "revenue_per_volume": 0.00037443543693689465,
-   "revenue_per_fees": 0.20260501553837507,
+   "fees_per_volume": 0.001900035206366837,
+   "revenue_per_volume": 0.000369148457692842,
+   "revenue_per_fees": 0.1942850619061482,
    "buyback_per_revenue": 1.0
   },
   "90d": {
-   "fees_per_volume": 0.0016522201655409048,
-   "revenue_per_volume": 0.00043037984908120844,
-   "revenue_per_fees": 0.2604857742674448,
+   "fees_per_volume": 0.0016784426577194076,
+   "revenue_per_volume": 0.0004321603683932842,
+   "revenue_per_fees": 0.2574769929766229,
    "buyback_per_revenue": 1.0
   },
   "365d": {
-   "fees_per_volume": 0.0016206109324582287,
-   "revenue_per_volume": 0.0003006687331244008,
-   "revenue_per_fees": 0.18552801730661564,
-   "buyback_per_revenue": 0.8999972164015211
+   "fees_per_volume": 0.0016275353807907078,
+   "revenue_per_volume": 0.0003013444045210227,
+   "revenue_per_fees": 0.1851538271165694,
+   "buyback_per_revenue": 0.9004596658935402
   },
   "all_time": {
-   "fees_per_volume": 0.0016373622368898108,
-   "revenue_per_volume": 0.0002692052386947514,
-   "revenue_per_fees": 0.16441397793936544,
-   "buyback_per_revenue": 0.8359269260317602
+   "fees_per_volume": 0.0016432229008225825,
+   "revenue_per_volume": 0.00026947372046873133,
+   "revenue_per_fees": 0.16399097184796732,
+   "buyback_per_revenue": 0.8366318782426215
   }
  },
  "value_capture": {
-  "market_cap_usd": 3935455002.0,
-  "circulating_supply_near": 1313084979.1201055,
-  "annualized_volume_usd_from_30d": 50373583728.166664,
-  "annualized_fees_usd_from_30d": 93095695.5,
-  "annualized_revenue_usd_from_30d": 18861654.833333332,
-  "annualized_buyback_usd_from_30d": 18861654.833333332,
-  "buyback_yield_on_mcap": 0.004792750729902344,
-  "price_to_annualized_revenue": 208.6484476985048,
-  "annualized_volume_per_usd_mcap": 12.799938940368213,
+  "market_cap_usd": 4238634522.0,
+  "circulating_supply_near": 1313211459.7220557,
+  "annualized_volume_usd_from_30d": 51096357324.333336,
+  "annualized_fees_usd_from_30d": 97084877.83333333,
+  "annualized_revenue_usd_from_30d": 18862141.5,
+  "annualized_buyback_usd_from_30d": 18862141.5,
+  "buyback_yield_on_mcap": 0.004450051402662548,
+  "price_to_annualized_revenue": 224.71650538725945,
+  "annualized_volume_per_usd_mcap": 12.054909914767437,
   "buyback_since": "2026-02-23",
-  "buyback_usd_since_start": 9019053.05,
-  "approx_near_bought_since_start": 3603941.558147007,
-  "approx_near_bought_pct_circulating": 0.002744636954541966,
+  "buyback_usd_since_start": 9065610.05,
+  "approx_near_bought_since_start": 3619669.832673684,
+  "approx_near_bought_pct_circulating": 0.002756349562651392,
   "note": "approx_near_bought assumes each day's buyback USD was spent at that day's price; DefiLlama reports USD, not tokens."
  },
  "relations": {
@@ -118,28 +118,28 @@
    "log_level_corr_SPURIOUS_RISK": -0.49318790404771407
   },
   "revenue_vs_price": {
-   "weekly_logchange_corr": 0.15440641648553627,
+   "weekly_logchange_corr": 0.15440221281260852,
    "n_weeks": 50,
    "lagged_corr": {
-    "-4": -0.13996951031137977,
-    "-3": 0.03503972250474631,
-    "-2": 0.2034641936482379,
-    "-1": -0.03701021401947145,
-    "0": 0.15440641648553627,
+    "-4": -0.13996305288516056,
+    "-3": 0.03508525375257877,
+    "-2": 0.20351674118289614,
+    "-1": -0.037002715237567395,
+    "0": 0.15440221281260852,
     "1": -0.1349145584011891,
     "2": -0.15206777163826563,
     "3": -0.04302896536602796,
     "4": 0.016948156618682014
    },
    "regression_price_on_flow": {
-    "slope": 0.013093228214498485,
-    "intercept": -0.0009287738255770164,
-    "r": 0.15440641648553627,
-    "r2": 0.023841341451904887,
+    "slope": 0.013092841694611796,
+    "intercept": -0.0009281441114358038,
+    "r": 0.15440221281260852,
+    "r2": 0.02384004332143005,
     "n": 50,
-    "t_stat": 1.0827439285305551
+    "t_stat": 1.0827137312045827
    },
-   "log_level_corr_SPURIOUS_RISK": 0.1983534785629792
+   "log_level_corr_SPURIOUS_RISK": 0.19833838432977446
   },
   "volume_vs_price_pre_buyback": {
    "weekly_logchange_corr": -0.13602685607651124,
@@ -1160,29 +1160,29 @@
   {
    "token": "Hyperliquid",
    "gecko_id": "coingecko:hyperliquid",
-   "market_cap_usd": 15785306411.508495,
-   "holders_revenue_30d_usd": 73716457.0,
-   "annualized_holders_revenue_usd": 896883560.1666666,
-   "mcap_to_annual_buyback": 17.60017365975036,
-   "last_day": "2026-11-29"
+   "market_cap_usd": 16399205468.304499,
+   "holders_revenue_30d_usd": 77725341.0,
+   "annualized_holders_revenue_usd": 945658315.5,
+   "mcap_to_annual_buyback": 17.3415759154338,
+   "last_day": "2026-11-30"
   },
   {
    "token": "pump.fun",
    "gecko_id": "coingecko:pump-fun",
-   "market_cap_usd": 932285178.9020878,
-   "holders_revenue_30d_usd": 16719600.0,
-   "annualized_holders_revenue_usd": 203421800.0,
-   "mcap_to_annual_buyback": 4.583015089346804,
-   "last_day": "2026-11-29"
+   "market_cap_usd": 1024842784.8053313,
+   "holders_revenue_30d_usd": 16698404.0,
+   "annualized_holders_revenue_usd": 203163915.33333334,
+   "mcap_to_annual_buyback": 5.044413438891745,
+   "last_day": "2026-11-30"
   },
   {
    "token": "Jupiter",
    "gecko_id": "coingecko:jupiter-exchange-solana",
-   "market_cap_usd": 815403117.0535724,
-   "holders_revenue_30d_usd": 4049906.19,
-   "annualized_holders_revenue_usd": 49273858.644999996,
-   "mcap_to_annual_buyback": 16.548391773582246,
-   "last_day": "2026-11-29"
+   "market_cap_usd": 820988386.1584855,
+   "holders_revenue_30d_usd": 4023324.0,
+   "annualized_holders_revenue_usd": 48950442.0,
+   "mcap_to_annual_buyback": 16.77182784495563,
+   "last_day": "2026-11-30"
   }
  ],
  "weekly": [
@@ -2300,9 +2300,9 @@
   {
    "week": "2026-11-23",
    "volume": 938125360.0,
-   "fees": 1552104.0,
-   "revenue": 363040.0,
-   "holders_revenue": 363040.0,
+   "fees": 1745339.0,
+   "revenue": 362274.0,
+   "holders_revenue": 362274.0,
    "price": 2.967267932415869,
    "tvl": 135711350.0,
    "btc": 59331.44831840097,
@@ -2519,12 +2519,12 @@
   },
   {
    "month": "2026-11",
-   "days": 29,
-   "volume": 4066861262.0,
-   "fees": 7526409.0,
-   "revenue": 1503756.0,
-   "holders_revenue": 1503756.0,
-   "avg_price": 3.4042148384428534
+   "days": 30,
+   "volume": 4199700602.0,
+   "fees": 7979579.0,
+   "revenue": 1550313.0,
+   "holders_revenue": 1550313.0,
+   "avg_price": 3.3894207580919544
   }
  ],
  "caveats": [
